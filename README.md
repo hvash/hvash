@@ -1,10 +1,16 @@
-- 👋 Hi, I’m @hvash
-- 👀 I’m interested in ... DevOps , DataScience, ML, Automation, Security and Cloud
-- 🌱 I’m currently learning ... DevOps
-- 💞️ I’m looking to Learn  ... More about DevOps Tools and their Uses 
-- 📫 How to reach me ... Mail me @himanshuvashisht80@gmail.com, Insta : @venerable.h.v 
+# Hi there, I'm Himanshu Vashisht 👋
 
-<!---
-hvash/hvash is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Certified ServiceNow System Administrator | ServiceNow Developer
+
+I'm a total tech geek and IT professional with **7+ years of experience in IT**, including **5 years diving deep into ServiceNow development, automation, integrations, and event management**. I thrive on tackling real-world enterprise challenges, picking up new platform tricks, and building cleaner, smarter workflows.
+
+---
+
+### 🚀 About Me
+- 🏆 **Certification:** Certified ServiceNow System Administrator (CSA) / Certified ServiceNow Application Developer (CAD) 
+- 🛠️ **What I do:** Architect, customize, and deploy scalable ITSM/AI solutions and platform enhancements in Agile environments
+- 🤝 **How I work:** Collaborative team player experienced in gathering requirements and partnering directly with clients and vendors from concept to deployment
+- 🌱 **Always learning:** Exploring new ServiceNow release features, flow optimizations, and integration patterns
+- 🎓 **Education:** B.Tech in Computer Science — *Mahatma Gandhi Mission College of Engineering & Technology, Noida*
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/himanshu-vashisht-43b53013a/)) | [himanshuvashisht80@gmail.com]
+---
